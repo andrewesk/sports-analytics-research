@@ -1,0 +1,9 @@
+# SYNTHETIC EXAMPLE DATA — illustrates the calibration-table format used in evaluation.
+# These numbers are fabricated for demonstration and are NOT the project's real results.
+predicted_bucket,n_predictions,actual_win_rate,ci_low,ci_high,verdict
+0.00-0.10,1200,0.24,0.11,0.39,model too low
+0.10-0.20,900,0.27,0.16,0.38,model too low
+0.20-0.40,1500,0.33,0.25,0.42,acceptable
+0.40-0.60,2100,0.52,0.45,0.58,calibrated
+0.60-0.80,1400,0.71,0.63,0.79,calibrated
+0.80-1.00,1600,0.88,0.81,0.94,calibrated
